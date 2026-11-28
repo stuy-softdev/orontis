@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+
+<!--
+    Leon Wong
+    GOD BLESS AMERICA
+    Leon Wong (me), Lucas Ou
+    Software Development 
+    Fall 2026
+    time spent: _._hrs
+    simple demo of CSS with no moving parts (no flask server)
+  -->
+
+<html>
+<head>
+    <title>NASA Images</title>
+</head>
+<body>
+    <h1>{{ title }}</h1>
+
+    {% if image %}
+        <img src="{{ image }}" width="500">
+    {% endif %}
+
+    <p>{{ explanation | safe}}</p>
+</body>
+</html>
