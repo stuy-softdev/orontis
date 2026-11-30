@@ -1,4 +1,4 @@
-TNPG: fjjfjfjf
+TNPG: NameTeam
 Roster: Leon Wong, Ivan Zheng
 K40: A Restful Journey Skyward
 2026-11-27
