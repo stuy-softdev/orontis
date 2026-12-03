@@ -4,15 +4,11 @@ K38: Free as in Beer|Speech?
 Time Spent: 0.5
 
 DISCO:
-- GNU stands for "GNU's Not Unix," which is a recursive acronym
-- GNU was designed to work similarly to Unix, though Stallman didn't consider Unix the ideal OS
-- GNU isn't public domain; people can modify and redistribute it, but they aren't allowed to make their versions proprietary
-- Unix compatibility gave GNU a practical starting point + made switching easier.
-- Source code --> lets users hire someone else to fix things instead of depending on the original vendor
-- Stallman later withdrew his prediction that most programmers would earn less.
+- Free software refers to freedom (not price)
+- GNU's Unix compatibility makes collaboration easier
+- GNU can be modified and redistributed, but must remain free
+- Free software reduces dependence on individual software vendors.
+- Programmers can earn money through technical support and custom development.
+- Freeware is not equal to free software
 
-
-Q/C/C:
-Q: What happens if companies benefit but contribute nothing?
-Q: How would a small developer pay bills while having no customers yet?
-C: Having permission to change code doesn't mean an ordinary user can afford the help.
+Q/C/C: How would large free software projects fund development without restricting access?
